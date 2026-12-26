@@ -1,0 +1,15 @@
+{
+    "name": "vori-hq/vori",
+    "description": "VORI crypto payments for PHP servers: create and look up payments, and check webhooks.",
+    "keywords": ["vori", "crypto", "payments", "usdt", "bitcoin", "checkout", "webhook"],
+    "homepage": "https://docs.vorihq.com",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": ">=7.4",
+        "ext-curl": "*",
+        "ext-json": "*"
+    },
+    "autoload": { "classmap": ["src/"] },
+    "scripts": { "test": "php tests/run.php" }
+}
