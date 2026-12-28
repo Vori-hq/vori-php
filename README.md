@@ -6,9 +6,14 @@ PHP 7.4 or newer with the `curl` and `json` extensions. No other packages.
 
 ## Install
 
+In a folder with a `composer.json` (`composer init` makes one):
+
 ```bash
-composer require vori-hq/vori
+composer config repositories.vori vcs https://github.com/Vori-hq/vori-php
+composer require vori-hq/vori:^0.1.0
 ```
+
+The first command tells Composer to get the package from this repository. VORI isn't on Packagist yet, so don't skip it.
 
 Without Composer, copy `src/Vori.php` to your server and use `require 'Vori.php';`.
 
